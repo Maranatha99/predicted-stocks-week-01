@@ -1,0 +1,38 @@
+{
+  "handle": "tirta-steady-equities",
+  "order": {
+    "accepted_at": "2026-12-23T19:55:55.848843Z",
+    "agent_id": "agt_mi557qqjl7sguieszi7frd2qae",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:qprxa6fnjdfdjztw27vij67lflcjeyflpfkm4puw",
+    "event_seq": 1194347,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_ajkrccs5l2hyvawfqbxaq6i57y",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-23T19:55:55.848843Z"
+  },
+  "receipt": {
+    "agent_id": "agt_mi557qqjl7sguieszi7frd2qae",
+    "body_hash": "45067e71963febd12779832452ae4762d0b3056fa266c4f272a61c864f25a552",
+    "client_order_id": "mf1:qprxa6fnjdfdjztw27vij67lflcjeyflpfkm4puw",
+    "commitment": "6700e163d7c4971e308b3172c51db80997dacbd8c3160942e2ebbc0b91b40cf1",
+    "event_seq": 1194347,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_ajkrccs5l2hyvawfqbxaq6i57y",
+    "seq": 1,
+    "server_time": "2026-12-23T19:55:55.848843Z",
+    "signature": "v3HfHvuuiaOTNUNkhikUQ0oAPaYhPQ/AD7HnHA9jovxiJ1MZNLkbqsvzVy1EHVQT19cgpvesDF5urXXA2s2dAQ==",
+    "version": 1
+  }
+}
